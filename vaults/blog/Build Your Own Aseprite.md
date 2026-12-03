@@ -20,12 +20,22 @@ At first I was gonna make a private fork of Aseprite, but GitHub doesn't let you
 3. Pick **Private**.
 4. Click **Create repository**.
 
+![[aseprite-01-new-repo.webp|GitHub's new repository form, named aseprite-demo, with visibility set to Private]]
+
 ## 2. Add the workflow
 
 1. On your new repo's page, click **creating a new file**.
+
+   ![[aseprite-02-create-file-link.webp|The empty repo's Quick setup box, with the creating a new file link ringed]]
+
 2. Name it `.github/workflows/build.yml` (just type the slashes and GitHub makes the folders for you).
 3. Paste in the workflow below.
+
+   ![[aseprite-03-editor.webp|GitHub's file editor with the name .github/workflows/build.yml and the workflow pasted in]]
+
 4. Click **Commit changes**, and then **Commit changes** again.
+
+   ![[aseprite-04-commit-dialog.webp|The Commit changes dialog, with its Commit changes button ringed]]
 
 ```yaml
 # Builds Aseprite from source for Windows, Linux and macOS.
@@ -144,14 +154,21 @@ jobs:
 
 1. Open your repo's **Actions** tab.
 2. Click **build** in the list on the left.
-3. Click **Run workflow**. Leave the version empty to get the latest release, or type a specific one from [Aseprite's releases](https://github.com/aseprite/aseprite/releases), like `v1.3.18.6`.
-4. Hit the green **Run workflow** button.
+3. Click **Run workflow**.
+
+   ![[aseprite-05-actions.webp|The Actions tab with the build workflow selected and its Run workflow button ringed]]
+
+4. Leave the version empty to get the latest release, or type a specific one from [Aseprite's releases](https://github.com/aseprite/aseprite/releases), like `v1.3.18.6`. Then hit the green **Run workflow** button.
+
+   ![[aseprite-06-run-workflow.webp|The Run workflow menu with an empty Aseprite version box and the green Run workflow button ringed]]
 
 Now you just wait, it all runs on GitHub's servers so you can close the tab and go do something else (and GitHub emails you if it fails).
 
 ## 4. Download it and run it
 
-Open the run and scroll down to **Artifacts**. Each platform's build shows up there as soon as it's done, so you don't have to wait for Windows if you're on a Mac. Grab the one for your computer:
+Open the run and scroll down to **Artifacts**. Each platform's build shows up there as soon as it's done, so you don't have to wait for Windows if you're on a Mac. Click the name of the one for your computer to download it:
+
+![[aseprite-07-artifacts.webp|The run's Artifacts list with the linux-x64, macos-arm64 and windows-x64 downloads ringed]]
 
 | Ends in | For |
 | --- | --- |
