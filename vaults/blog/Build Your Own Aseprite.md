@@ -7,7 +7,7 @@ created_at: "2026-12-03T00:00"
 
 I bought Aseprite on Steam ages ago, and that's fine on my own machines, but I also needed it on a couple of computers where I can't install Steam. Aseprite's source is public though, and the license actually lets you build it yourself for personal use, so I set up a tiny private GitHub repo that does the whole build for me (Windows, macOS & Linux) and spits out a zip for each.
 
-A few friends wanted the same thing, so I figured I'd write it down. All you need is a free GitHub account and about five minutes. Each build takes around 40 minutes, but that's 40 minutes on GitHub's servers, so nothing gets installed on your own computer.
+A few friends wanted the same thing, so I figured I'd write it down. All you need is a free GitHub account and about five minutes. The builds run on GitHub's servers, so nothing gets installed on your own computer, and all three platforms build at the same time: in my runs macOS took about 12 minutes, Linux 14 to 19, and Windows the longest at 36 to 38.
 
 ## Why it's not a fork
 
@@ -151,7 +151,7 @@ Now you just wait, it all runs on GitHub's servers so you can close the tab and 
 
 ## 4. Download it and run it
 
-Once the run has a green check, open it and scroll down to **Artifacts**, then grab the one for your computer:
+Open the run and scroll down to **Artifacts**. Each platform's build shows up there as soon as it's done, so you don't have to wait for Windows if you're on a Mac. Grab the one for your computer:
 
 | Ends in | For |
 | --- | --- |
