@@ -11,7 +11,7 @@ stack:
   - Svelte
   - WebGL
 live: "https://caelest.is"
-source: "https://github.com/mia-riezebos/Caelestis"
+source: "https://github.com/mia-cx/Caelestis"
 ---
 
 Caelestis gives groups painting on wplace.live a shared template server, keeps local and shared templates in one tree, and tracks painting progress without making the browser scan the whole template first.

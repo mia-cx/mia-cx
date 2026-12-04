@@ -2,7 +2,7 @@
 tags:
   - work/code
 created_at: 2026-07-06T00:00
-description: "A Discord moderation bot that catches scam and spam raids with honeypot channels. Built on protocord."
+description: "A Discord moderation bot that catches scam and spam raids with honeypot channels."
 stack:
   - TypeScript
   - SQLite

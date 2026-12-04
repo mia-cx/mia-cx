@@ -7,4 +7,4 @@ description: An opinionated theme for Obsidian and Quartz, for editing and legib
 created_at: 2025-09-05T00:00
 ---
 
-
+mCX is an opinionated theme for Obsidian and Quartz, tuned for editing and legibility. It's built around Archivo for the interface, the Monaspace family for editing and Monaspace Xenon for reading, and Obsidian's own font settings still override any of them.

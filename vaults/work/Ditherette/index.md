@@ -9,6 +9,7 @@ description: "In-browser dithering and colour conversion."
 stack:
   - TypeScript
   - Svelte
+live: "https://ditherette.mia.cx"
 source: "https://github.com/mia-cx/ditherette"
 ---
 
