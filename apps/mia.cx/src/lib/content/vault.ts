@@ -10,6 +10,7 @@
  */
 import { marked } from 'marked';
 import { vaults } from 'virtual:svartz/host';
+import { imageSizes } from './image-sizes';
 
 /** A top-level folder of the vault, and the section of the site it fills. */
 export type SectionId = 'work' | 'blog';
@@ -250,6 +251,7 @@ const destinations = new Map(entries.map((entry) => [entry.path, entry.href]));
 export function render(markdown: string): string {
     const renderer = new marked.Renderer();
     const link = renderer.link.bind(renderer);
+    const image = renderer.image.bind(renderer);
     const seen = new Map<string, number>();
     renderer.heading = ({ text: plain, tokens, depth }) => {
         const base = headingId(plain);
@@ -266,6 +268,12 @@ export function render(markdown: string): string {
         const destination = destinations.get(path);
         if (destination === path) return link({ ...token, href });
         return destination ? link({ ...token, href: destination }) : renderer.parser.parseInline(token.tokens);
+    };
+    // The size reserves an image's space before it loads, so the text around it never moves.
+    renderer.image = (token) => {
+        const size = imageSizes.get(token.href);
+        const attributes = `loading="lazy"${size ? ` width="${size.width}" height="${size.height}"` : ''}`;
+        return image(token).replace('<img ', `<img ${attributes} `);
     };
     return marked.parse(markdown, { renderer, async: false, gfm: true }) as string;
 }

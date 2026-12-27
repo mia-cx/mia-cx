@@ -52,7 +52,11 @@ under each of those filters.
 
 The body is ordinary Obsidian Markdown and becomes the page. Start sections at `##`: the page's title is its only `#`.
 `[[Wikilinks]]` resolve by filename, `title` or `aliases`, across `work/` and `blog/`, and `[[Note#Heading]]` links to
-the heading. Every page lists the notes that mention it. `![[attachments]]` resolve anywhere in the vault.
+the heading. Every page lists the notes that mention it.
+
+`![[picture.webp|what it shows]]` embeds an image from anywhere in the vault. The text after the bar is its alt text,
+for people who can't see it. The site gives each image its size, so nothing moves while it loads. Keep images beside
+their note, as WebP at most 1600 px wide.
 
 The URL comes from the filename (or `slug`), normalised: `Software I Use.md` is `/blog/software-i-use`. Renaming a note
 renames its URL, so set `slug` to keep an old one. A project folder's `index.md` takes its URL from the folder and

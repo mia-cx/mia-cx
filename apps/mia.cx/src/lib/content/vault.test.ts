@@ -4,6 +4,7 @@ import { render } from './vault';
 vi.mock('virtual:svartz/host', () => ({
     vaults: [{ id: 'site', artifacts: { index: { entries: [], backlinks: {} } } }],
 }));
+vi.mock('./image-sizes', () => ({ imageSizes: new Map([['/work/two%20maps.webp', { width: 1600, height: 900 }]]) }));
 
 /** A note as Svartz indexes it, with the fields mia.cx reads. */
 const note = (
@@ -127,6 +128,17 @@ describe('links between notes', () => {
         expect(html).toContain('<a href="/work/maal">Maal</a>');
         expect(html).toContain('<a href="https://theme.dev">Theme</a>');
         expect(html).toContain(' Sketch</p>');
+    });
+});
+
+describe('images', () => {
+    it('reserve their space, load lazily and keep their alt text', () => {
+        const html = render('![Two "maps"](/work/two%20maps.webp)');
+        const image = /<img[^>]*>/.exec(html)?.[0];
+        expect(image).toContain('src="/work/two%20maps.webp"');
+        expect(image).toContain('width="1600" height="900"');
+        expect(image).toContain('loading="lazy"');
+        expect(image).toContain('alt="Two &quot;maps&quot;"');
     });
 });
 
