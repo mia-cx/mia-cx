@@ -20,8 +20,20 @@
     "assets": {
         "binding": "ASSETS",
         "directory": ".svelte-kit/cloudflare",
-        // Pages share their URL with their Markdown twin, so the Worker has to see them first.
-        "run_worker_first": ["/*", "!/_app/*"],
+        // Pages share their URL with their Markdown twin, so the Worker has to see them first. Images skip
+        // it: SvelteKit's Worker answers 404 for the ones Svartz publishes from the vault, since it only
+        // knows the files in static/.
+        "run_worker_first": [
+            "/*",
+            "!/_app/*",
+            "!/*.webp",
+            "!/*.avif",
+            "!/*.png",
+            "!/*.jpg",
+            "!/*.jpeg",
+            "!/*.gif",
+            "!/*.svg",
+        ],
     },
     "observability": {
         "enabled": true,
