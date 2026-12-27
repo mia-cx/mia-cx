@@ -128,6 +128,14 @@ mia-marker {
     display: block;
     position: relative;
 }
+/*
+ * The marker isolates itself by default, to stay under headers outside it. Here the header is inside, and
+ * the page has to share the root's stacking context: the light hero's text blends with the background, and
+ * the header sits above the field. `:root` outranks the marker's own stylesheet.
+ */
+:root mia-marker {
+    isolation: auto;
+}
 
 .visually-hidden {
     position: absolute;
