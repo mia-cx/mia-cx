@@ -7,7 +7,7 @@
     import { ArrowLink, Socials } from '@mia-cx/ui';
     import Contact from '$lib/components/Contact.svelte';
     import CVButtons from '$lib/cv/CVButtons.svelte';
-    import { intro, otherSocials, primarySocials, site, summary } from '$lib/content/site';
+    import { contact, intro, otherSocials, primarySocials, site, summary } from '$lib/content/site';
     import { featuredWork } from '$lib/content/vault';
 
     const featured = featuredWork;
@@ -53,7 +53,7 @@
                 <p class="lead" data-enter style:--enter="1">I'm</p>
                 <h1 data-enter style:--enter="2">{site.name}</h1>
                 <p class="intro" data-enter style:--enter="3">
-                    {intro}
+                    {intro} Email me at <a class="email" href="mailto:{contact.email}">{contact.email}</a>.
                     <ArrowLink class="more" href="/about">Read more</ArrowLink>
                 </p>
                 <p class="pronouns mono" data-enter style:--enter="4">{site.pronouns}</p>
@@ -327,6 +327,10 @@
         max-width: 46ch;
         font-size: clamp(16px, 1.4vw, 19px);
         line-height: 1.55;
+    }
+    .email {
+        color: inherit;
+        white-space: nowrap;
     }
     .intro :global(.more) {
         font-weight: 600;

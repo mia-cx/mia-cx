@@ -14,6 +14,10 @@ uses the organisation's Cloudflare account variable and token rather than Cloudf
 
 ## Content
 
+The homepage and /about open with the work Mia wants and how to reach her, because hiring managers and clients read those
+first. Featured projects each have a page that tells them the problem, her choices and her part in it, with pictures.
+Product sites serve the products' own users.
+
 Work and posts live in one Obsidian vault, `vaults/`, mounted at the site root by `apps/mia.cx/svartz.config.ts`, so its
 `work/` and `blog/` folders are `/work` and `/blog` and wikilinks cross between them. A Project is a flat note or a
 folder in `work/` with an `index.md` overview; every other note in a project folder is a Project post, with one page at

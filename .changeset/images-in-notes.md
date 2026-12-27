@@ -1,7 +1,5 @@
 ---
-"@mia-cx/mia.cx": minor
+'@mia-cx/mia.cx': minor
 ---
 
-<!-- @format -->
-
-Project pages and posts can show pictures: each one reserves its space before it loads, so the text never jumps.
+Project pages and posts can show pictures. Each one reserves its space before it loads, so the text never jumps.
