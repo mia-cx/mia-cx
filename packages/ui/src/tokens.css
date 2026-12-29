@@ -1,15 +1,15 @@
 /*
  * Design tokens for mia.cx sites, dark by default with a light theme. Each colour is
  * `light-dark(light, dark)`, so `color-scheme` picks the palette: the system preference, unless a site
- * sets `data-theme` on <html> to force one. Dark comes from the Chromatic Atmosphere field: near-black
- * plum base, bloom magenta, bokeh violet, warm off-white ink. Light is the printed CV's: white paper
- * and plum ink.
+ * sets `data-theme` on <html> to force one. Dark is a near-black, near-neutral
+ * base, so the Chromatic Atmosphere field's colours stand out on it, with accents lifted from the field
+ * and warm off-white ink. Light is the printed CV's: white paper and plum ink.
  * Another site can reuse the token names with its own values and every component follows.
  */
 :root {
-    /* The page and the header tint. Dark is the field's base, sampled from a render, so the page is
-       already the field's colour before the shader's first frame; light is paper. */
-    --haze: light-dark(#fff, #221820);
+    /* The page and the header tint. The field washes its purple over it. `theme-color` in mia.cx's
+       app.html repeats these values. */
+    --haze: light-dark(#fff, #181a1b);
     --bg: var(--haze);
     --panel: light-dark(#fff, #0d0f12);
     --panel-line: light-dark(#dcd8d3, #1a1c22);
@@ -30,8 +30,8 @@
     --pre: light-dark(rgb(0 0 0 / 5%), rgb(0 0 0 / 45%));
     --menu-shadow: light-dark(rgb(0 0 0 / 25%), rgb(0 0 0 / 90%));
 
-    /* The field's flat stand-in without graphics. */
-    --atmosphere-fallback: light-dark(#fff, #3b2736);
+    /* The field's flat stand-in without graphics: `--haze` under the field's wash, 0.86 × haze + (31, 19, 32). */
+    --atmosphere-fallback: light-dark(#fff, #342937);
 
     --font-sans: 'Archivo Variable', Archivo, system-ui, sans-serif;
     --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;

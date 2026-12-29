@@ -408,7 +408,7 @@
         position: fixed;
         inset: 0;
         z-index: -1;
-        background: var(--atmosphere-fallback, #3b2736);
+        background: var(--atmosphere-fallback, #342937);
         pointer-events: none;
     }
     .fps {
