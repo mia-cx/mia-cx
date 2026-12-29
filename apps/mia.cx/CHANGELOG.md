@@ -1,5 +1,15 @@
 # @mia-cx/mia.cx
 
+## 0.7.0
+
+### Minor Changes
+
+- 50467da: The dark theme's background is a darker, near-neutral grey instead of plum, so the field's pink and purple stand out more.
+
+### Patch Changes
+
+- f765fec: Dark Reader leaves the site alone, since it already has a dark theme. With it on, the narration's highlight had no colour, and buttons had no background.
+
 ## 0.6.0
 
 ### Minor Changes
