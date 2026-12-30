@@ -1,5 +1,11 @@
 # @mia-cx/mia.cx
 
+## 0.7.1
+
+### Patch Changes
+
+- 10c39de: Textile has its own project page, with its first post: "Discord bots should be trivial to run".
+
 ## 0.7.0
 
 ### Minor Changes
